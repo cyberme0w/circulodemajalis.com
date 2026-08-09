@@ -3,29 +3,42 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>http://circulodemajalis.com/en/</loc>
-    <lastmod>2026-07-25T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="pt"
-                href="http://circulodemajalis.com/"
-                />
+    <lastmod>2026-08-09T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
                 href="http://circulodemajalis.com/en/"
                 />
-  </url><url>
-    <loc>http://circulodemajalis.com/en/news/</loc>
-    <lastmod>2026-07-25T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="pt"
-                href="http://circulodemajalis.com/news/"
+                href="http://circulodemajalis.com/"
+                />
+  </url><url>
+    <loc>http://circulodemajalis.com/en/news/2026-08-02-fmdc26-diplomas/</loc>
+    <lastmod>2026-08-09T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="pt"
+                href="http://circulodemajalis.com/news/2026-08-02-fmdc26-diplomas/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
+                href="http://circulodemajalis.com/en/news/2026-08-02-fmdc26-diplomas/"
+                />
+  </url><url>
+    <loc>http://circulodemajalis.com/en/news/</loc>
+    <lastmod>2026-08-09T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
                 href="http://circulodemajalis.com/en/news/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="pt"
+                href="http://circulodemajalis.com/news/"
                 />
   </url><url>
     <loc>http://circulodemajalis.com/en/news/2026-07-25-primeiro-dia-da-feira-medieval-de-canha/</loc>
@@ -45,13 +58,13 @@
     <lastmod>2026-07-24T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="pt"
-                href="http://circulodemajalis.com/events/2026-07-24-feira-medieval/"
+                hreflang="en"
+                href="http://circulodemajalis.com/en/events/2026-07-24-feira-medieval/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="http://circulodemajalis.com/en/events/2026-07-24-feira-medieval/"
+                hreflang="pt"
+                href="http://circulodemajalis.com/events/2026-07-24-feira-medieval/"
                 />
   </url><url>
     <loc>http://circulodemajalis.com/en/news/2026-06-16-bruxa-de-canha/</loc>
@@ -84,13 +97,13 @@
     <lastmod>2026-05-20T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="pt"
-                href="http://circulodemajalis.com/news/2026-05-20-fmc26-fachadas/"
+                hreflang="en"
+                href="http://circulodemajalis.com/en/news/2026-05-20-fmc26-fachadas/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="http://circulodemajalis.com/en/news/2026-05-20-fmc26-fachadas/"
+                hreflang="pt"
+                href="http://circulodemajalis.com/news/2026-05-20-fmc26-fachadas/"
                 />
   </url><url>
     <loc>http://circulodemajalis.com/en/news/2026-05-12-fmc26-voluntarios/</loc>
@@ -149,13 +162,13 @@
     <lastmod>2026-03-20T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="pt"
-                href="http://circulodemajalis.com/events/2026-03-20-dia-da-arvore/"
+                hreflang="en"
+                href="http://circulodemajalis.com/en/events/2026-03-20-dia-da-arvore/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="http://circulodemajalis.com/en/events/2026-03-20-dia-da-arvore/"
+                hreflang="pt"
+                href="http://circulodemajalis.com/events/2026-03-20-dia-da-arvore/"
                 />
   </url><url>
     <loc>http://circulodemajalis.com/en/news/2026-03-01-entrevista-ativamente/</loc>
@@ -175,13 +188,13 @@
     <lastmod>2026-02-28T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="pt"
-                href="http://circulodemajalis.com/events/2026-02-28-feira-medieval-na-btl/"
+                hreflang="en"
+                href="http://circulodemajalis.com/en/events/2026-02-28-feira-medieval-na-btl/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="http://circulodemajalis.com/en/events/2026-02-28-feira-medieval-na-btl/"
+                hreflang="pt"
+                href="http://circulodemajalis.com/events/2026-02-28-feira-medieval-na-btl/"
                 />
   </url><url>
     <loc>http://circulodemajalis.com/en/news/2026-02-22-btl-feira-26/</loc>
@@ -214,26 +227,26 @@
     <lastmod>2026-02-04T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="pt"
-                href="http://circulodemajalis.com/news/2026-02-04-fmc-inscricao/"
+                hreflang="en"
+                href="http://circulodemajalis.com/en/news/2026-02-04-fmc-inscricao/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="http://circulodemajalis.com/en/news/2026-02-04-fmc-inscricao/"
+                hreflang="pt"
+                href="http://circulodemajalis.com/news/2026-02-04-fmc-inscricao/"
                 />
   </url><url>
     <loc>http://circulodemajalis.com/en/news/2026-01-17-dia-da-arvore/</loc>
     <lastmod>2026-01-17T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="pt"
-                href="http://circulodemajalis.com/news/2026-01-17-dia-da-arvore/"
+                hreflang="en"
+                href="http://circulodemajalis.com/en/news/2026-01-17-dia-da-arvore/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="http://circulodemajalis.com/en/news/2026-01-17-dia-da-arvore/"
+                hreflang="pt"
+                href="http://circulodemajalis.com/news/2026-01-17-dia-da-arvore/"
                 />
   </url><url>
     <loc>http://circulodemajalis.com/en/news/2026-02-03-raiz-de-canha/</loc>
@@ -253,26 +266,26 @@
     <lastmod>2026-01-04T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="pt"
-                href="http://circulodemajalis.com/news/2026-01-04-mercado-natal-pegoes/"
+                hreflang="en"
+                href="http://circulodemajalis.com/en/news/2026-01-04-mercado-natal-pegoes/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="http://circulodemajalis.com/en/news/2026-01-04-mercado-natal-pegoes/"
+                hreflang="pt"
+                href="http://circulodemajalis.com/news/2026-01-04-mercado-natal-pegoes/"
                 />
   </url><url>
     <loc>http://circulodemajalis.com/en/news/2025-12-07-migracoes/</loc>
     <lastmod>2025-12-07T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="pt"
-                href="http://circulodemajalis.com/news/2025-12-07-migracoes/"
+                hreflang="en"
+                href="http://circulodemajalis.com/en/news/2025-12-07-migracoes/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="http://circulodemajalis.com/en/news/2025-12-07-migracoes/"
+                hreflang="pt"
+                href="http://circulodemajalis.com/news/2025-12-07-migracoes/"
                 />
   </url><url>
     <loc>http://circulodemajalis.com/en/events/2025-11-30-almoco/</loc>
@@ -292,52 +305,52 @@
     <lastmod>2025-11-17T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="pt"
-                href="http://circulodemajalis.com/events/2025-11-17-dia-da-criatividade/"
+                hreflang="en"
+                href="http://circulodemajalis.com/en/events/2025-11-17-dia-da-criatividade/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="http://circulodemajalis.com/en/events/2025-11-17-dia-da-criatividade/"
+                hreflang="pt"
+                href="http://circulodemajalis.com/events/2025-11-17-dia-da-criatividade/"
                 />
   </url><url>
     <loc>http://circulodemajalis.com/en/events/2025-09-26-a-voz-dos-montes/</loc>
     <lastmod>2025-09-26T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="pt"
-                href="http://circulodemajalis.com/events/2025-09-26-a-voz-dos-montes/"
+                hreflang="en"
+                href="http://circulodemajalis.com/en/events/2025-09-26-a-voz-dos-montes/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="http://circulodemajalis.com/en/events/2025-09-26-a-voz-dos-montes/"
+                hreflang="pt"
+                href="http://circulodemajalis.com/events/2025-09-26-a-voz-dos-montes/"
                 />
   </url><url>
     <loc>http://circulodemajalis.com/en/news/2025-09-11-despertares-01/</loc>
     <lastmod>2025-09-11T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="pt"
-                href="http://circulodemajalis.com/news/2025-09-11-despertares-01/"
+                hreflang="en"
+                href="http://circulodemajalis.com/en/news/2025-09-11-despertares-01/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="http://circulodemajalis.com/en/news/2025-09-11-despertares-01/"
+                hreflang="pt"
+                href="http://circulodemajalis.com/news/2025-09-11-despertares-01/"
                 />
   </url><url>
     <loc>http://circulodemajalis.com/en/news/2025-08-17-candidatura-turismo-portugal/</loc>
     <lastmod>2025-08-17T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="pt"
-                href="http://circulodemajalis.com/news/2025-08-17-candidatura-turismo-portugal/"
+                hreflang="en"
+                href="http://circulodemajalis.com/en/news/2025-08-17-candidatura-turismo-portugal/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="http://circulodemajalis.com/en/news/2025-08-17-candidatura-turismo-portugal/"
+                hreflang="pt"
+                href="http://circulodemajalis.com/news/2025-08-17-candidatura-turismo-portugal/"
                 />
   </url><url>
     <loc>http://circulodemajalis.com/en/events/</loc>
@@ -357,26 +370,26 @@
     <lastmod>2025-07-11T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="pt"
-                href="http://circulodemajalis.com/events/2025-07-11-feira-medieval/"
+                hreflang="en"
+                href="http://circulodemajalis.com/en/events/2025-07-11-feira-medieval/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="http://circulodemajalis.com/en/events/2025-07-11-feira-medieval/"
+                hreflang="pt"
+                href="http://circulodemajalis.com/events/2025-07-11-feira-medieval/"
                 />
   </url><url>
     <loc>http://circulodemajalis.com/en/events/2025-06-26-exposicao-aves-em-canha/</loc>
     <lastmod>2025-06-26T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="pt"
-                href="http://circulodemajalis.com/events/2025-06-26-exposicao-aves-em-canha/"
+                hreflang="en"
+                href="http://circulodemajalis.com/en/events/2025-06-26-exposicao-aves-em-canha/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="http://circulodemajalis.com/en/events/2025-06-26-exposicao-aves-em-canha/"
+                hreflang="pt"
+                href="http://circulodemajalis.com/events/2025-06-26-exposicao-aves-em-canha/"
                 />
   </url><url>
     <loc>http://circulodemajalis.com/en/events/2025-05-17-segundo-aniversario/</loc>
@@ -409,13 +422,13 @@
     <lastmod>2025-03-15T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="pt"
-                href="http://circulodemajalis.com/events/2025-03-15-feira-medieval-na-btl/"
+                hreflang="en"
+                href="http://circulodemajalis.com/en/events/2025-03-15-feira-medieval-na-btl/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="http://circulodemajalis.com/en/events/2025-03-15-feira-medieval-na-btl/"
+                hreflang="pt"
+                href="http://circulodemajalis.com/events/2025-03-15-feira-medieval-na-btl/"
                 />
   </url><url>
     <loc>http://circulodemajalis.com/en/events/2024-11-24-almoco-herdade-moinho-novo/</loc>
@@ -435,26 +448,26 @@
     <lastmod>2024-11-16T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="pt"
-                href="http://circulodemajalis.com/events/2024-11-16-rendilhadas-dia-da-criatividade/"
+                hreflang="en"
+                href="http://circulodemajalis.com/en/events/2024-11-16-rendilhadas-dia-da-criatividade/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="http://circulodemajalis.com/en/events/2024-11-16-rendilhadas-dia-da-criatividade/"
+                hreflang="pt"
+                href="http://circulodemajalis.com/events/2024-11-16-rendilhadas-dia-da-criatividade/"
                 />
   </url><url>
     <loc>http://circulodemajalis.com/en/events/2024-08-31-memorias-com-asas/</loc>
     <lastmod>2024-08-31T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="pt"
-                href="http://circulodemajalis.com/events/2024-08-31-memorias-com-asas/"
+                hreflang="en"
+                href="http://circulodemajalis.com/en/events/2024-08-31-memorias-com-asas/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="http://circulodemajalis.com/en/events/2024-08-31-memorias-com-asas/"
+                hreflang="pt"
+                href="http://circulodemajalis.com/events/2024-08-31-memorias-com-asas/"
                 />
   </url><url>
     <loc>http://circulodemajalis.com/en/events/2024-03-21-dia-mundial-da-arvore-2024/</loc>
@@ -474,13 +487,13 @@
     <lastmod>2023-08-31T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="pt"
-                href="http://circulodemajalis.com/events/2023-08-31-festa-de-canha-exposicao-momento/"
+                hreflang="en"
+                href="http://circulodemajalis.com/en/events/2023-08-31-festa-de-canha-exposicao-momento/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="http://circulodemajalis.com/en/events/2023-08-31-festa-de-canha-exposicao-momento/"
+                hreflang="pt"
+                href="http://circulodemajalis.com/events/2023-08-31-festa-de-canha-exposicao-momento/"
                 />
   </url><url>
     <loc>http://circulodemajalis.com/en/events/2023-06-01-primeiro-aniversario/</loc>
@@ -499,25 +512,25 @@
     <loc>http://circulodemajalis.com/en/about/</loc>
     <xhtml:link
                 rel="alternate"
-                hreflang="pt"
-                href="http://circulodemajalis.com/about/"
+                hreflang="en"
+                href="http://circulodemajalis.com/en/about/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="http://circulodemajalis.com/en/about/"
+                hreflang="pt"
+                href="http://circulodemajalis.com/about/"
                 />
   </url><url>
     <loc>http://circulodemajalis.com/en/join/</loc>
     <xhtml:link
                 rel="alternate"
-                hreflang="pt"
-                href="http://circulodemajalis.com/join/"
+                hreflang="en"
+                href="http://circulodemajalis.com/en/join/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="http://circulodemajalis.com/en/join/"
+                hreflang="pt"
+                href="http://circulodemajalis.com/join/"
                 />
   </url>
 </urlset>

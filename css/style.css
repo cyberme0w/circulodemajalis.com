@@ -460,7 +460,6 @@ footer p a:hover {
   transition: 0.2s; -webkit-transition: 0.2s;
 }
 
-
 /*******************************************************************************
  * GENERAL STYLING
  ******************************************************************************/
@@ -700,4 +699,78 @@ div.to-check {
   transition: var(--transition-time);
   transform: rotate(3deg) scale(0.9);
   filter: drop-shadow(8px 8px);
+}
+
+/*******************************************************************************
+ * SHORTCODE: SQUARE PREVIEW GALLERY
+ ******************************************************************************/
+
+.square-preview-gallery {
+  text-align: center;
+
+  > button {
+    width: 100%;
+    border: none;
+    padding: 0;
+    display: inline-block;
+    cursor: grab;
+
+    img {
+      display: inline-block;
+    }
+  }
+}
+
+@media screen                        { .square-preview-gallery button { max-width: 24%; } }
+@media screen and (max-width: 55rem) { .square-preview-gallery button { max-width: 32%; } }
+@media screen and (max-width: 45rem) { .square-preview-gallery button { max-width: 48%; } }
+
+dialog.square-preview-gallery-full:open {
+  width: 95%;
+  height: 90%;
+}
+
+dialog.square-preview-gallery-full {
+  width: 0%;
+  height: 0%;
+  background-color: rgba(0, 0, 0, 0.5);
+  border: none;
+  border-radius: 0.5em;
+  backdrop-filter: blur(5px);
+  position: fixed;
+
+  button {
+    position: relative;
+    min-height: 100%;
+    min-width: 100%;
+    background-color: rgba(0, 0, 0, 0);
+    border: none;
+
+    img {
+      display: block;
+      max-width: 100%;
+      max-height: 85vh;
+      width: auto;
+    }
+
+    p {
+      margin: 0.5em;
+      color: white;
+    }
+
+    p.desc {
+      font-style: italic;
+    }
+  }
+}
+
+/*******************************************************************************
+ * SHORTCODE: BORDER ME BABY
+ ******************************************************************************/
+.border-me-baby {
+  border: 1px solid black;
+  font-weight: bold;
+  padding: 1em;
+  margin: 0.5em;
+  text-align: center;
 }
