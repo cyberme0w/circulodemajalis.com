@@ -707,6 +707,7 @@ div.to-check {
 
 .square-preview-gallery {
   text-align: center;
+  padding-top: 1.5em;
 
   > button {
     width: 100%;
