@@ -566,6 +566,10 @@ article > blockquote {
   width: 100%;
 }
 
+.yt-link a img:hover {
+  filter: none; /* Disable the default drop box filter blur */
+}
+
 .yt-link a p {
   grid-row: 1;
   grid-column: 1;

@@ -3,7 +3,7 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>http://circulodemajalis.com/en/</loc>
-    <lastmod>2026-08-09T00:00:00+00:00</lastmod>
+    <lastmod>2026-08-16T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -13,6 +13,32 @@
                 rel="alternate"
                 hreflang="pt"
                 href="http://circulodemajalis.com/"
+                />
+  </url><url>
+    <loc>http://circulodemajalis.com/en/news/2026-08-16-fmdc-em-campo-maior/</loc>
+    <lastmod>2026-08-16T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://circulodemajalis.com/en/news/2026-08-16-fmdc-em-campo-maior/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="pt"
+                href="http://circulodemajalis.com/news/2026-08-16-fmdc-em-campo-maior/"
+                />
+  </url><url>
+    <loc>http://circulodemajalis.com/en/news/</loc>
+    <lastmod>2026-08-16T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://circulodemajalis.com/en/news/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="pt"
+                href="http://circulodemajalis.com/news/"
                 />
   </url><url>
     <loc>http://circulodemajalis.com/en/news/2026-08-02-fmdc26-diplomas/</loc>
@@ -26,19 +52,6 @@
                 rel="alternate"
                 hreflang="en"
                 href="http://circulodemajalis.com/en/news/2026-08-02-fmdc26-diplomas/"
-                />
-  </url><url>
-    <loc>http://circulodemajalis.com/en/news/</loc>
-    <lastmod>2026-08-09T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="http://circulodemajalis.com/en/news/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="pt"
-                href="http://circulodemajalis.com/news/"
                 />
   </url><url>
     <loc>http://circulodemajalis.com/en/news/2026-07-25-primeiro-dia-da-feira-medieval-de-canha/</loc>
