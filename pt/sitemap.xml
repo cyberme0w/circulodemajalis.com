@@ -3,7 +3,7 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>http://circulodemajalis.com/</loc>
-    <lastmod>2026-08-16T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-17T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -13,6 +13,45 @@
                 rel="alternate"
                 hreflang="pt"
                 href="http://circulodemajalis.com/"
+                />
+  </url><url>
+    <loc>http://circulodemajalis.com/events/2026-11-17-dc26/</loc>
+    <lastmod>2026-11-17T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://circulodemajalis.com/en/events/2026-11-17-dc26/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="pt"
+                href="http://circulodemajalis.com/events/2026-11-17-dc26/"
+                />
+  </url><url>
+    <loc>http://circulodemajalis.com/news/2026-10-18-dc26/</loc>
+    <lastmod>2026-10-18T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://circulodemajalis.com/en/news/2026-10-18-dc26/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="pt"
+                href="http://circulodemajalis.com/news/2026-10-18-dc26/"
+                />
+  </url><url>
+    <loc>http://circulodemajalis.com/news/</loc>
+    <lastmod>2026-10-18T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://circulodemajalis.com/en/news/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="pt"
+                href="http://circulodemajalis.com/news/"
                 />
   </url><url>
     <loc>http://circulodemajalis.com/news/2026-08-16-fmdc-em-campo-maior/</loc>
@@ -26,19 +65,6 @@
                 rel="alternate"
                 hreflang="pt"
                 href="http://circulodemajalis.com/news/2026-08-16-fmdc-em-campo-maior/"
-                />
-  </url><url>
-    <loc>http://circulodemajalis.com/news/</loc>
-    <lastmod>2026-08-16T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="http://circulodemajalis.com/en/news/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="pt"
-                href="http://circulodemajalis.com/news/"
                 />
   </url><url>
     <loc>http://circulodemajalis.com/news/2026-08-02-fmdc26-diplomas/</loc>
